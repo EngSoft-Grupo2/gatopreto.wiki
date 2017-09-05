@@ -1,3 +1,3 @@
 # Bem vindo à Wiki do Projeto Gato Preto!
 
-Bem vindo! [Clique aqui](about:blank) para saber mais sobre o projeto.
+Bem vindo! [Clique aqui](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Projeto-Gato-Preto-(vis%C3%A3o)) para saber mais sobre o projeto.
