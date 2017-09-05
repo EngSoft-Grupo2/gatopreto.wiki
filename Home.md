@@ -1,0 +1,1 @@
+# Bem vindo à Wiki do Projeto Gato Preto!
