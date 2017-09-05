@@ -5,3 +5,5 @@
 * Diretrizes de controle de versão
 __________________________________
 * Framework de Desenvolvimento
+__________________________________
+* Diretrizes da wiki
