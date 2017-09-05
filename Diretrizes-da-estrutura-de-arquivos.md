@@ -1,0 +1,2 @@
+1. O diretório _Project **DEVE** seguir a estrutura configurada no primeiro commit. Não apague nenhum diretório. Caso uma mudança seja necessária, comunique ao grupo.
+2. Para evitar conflitos com Assets de terceitos, novos Assets criados para o projeto **APENAS** dentro do diretório _Project.
