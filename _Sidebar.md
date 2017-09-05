@@ -1,7 +1,7 @@
 ### Diretrizes do projeto
-* Diretrizes de código
-* Diretrizes da estrutura de arquivos
-* Diretrizes de controle de versão
 * Diretrizes específicas da engine
+* Diretrizes da estrutura de arquivos
+* Diretrizes de código
+* Diretrizes de controle de versão
 __________________________________
 * Framework de Desenvolvimento
