@@ -1,5 +1,5 @@
 ### Diretrizes do projeto
-* Diretrizes específicas da engine
+* [Diretrizes específicas da engine](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-espec%C3%ADficas-da-engine)
 * Diretrizes da estrutura de arquivos
 * Diretrizes de código
 * Diretrizes de controle de versão
