@@ -8,7 +8,7 @@ __________________________________
 * [Framework de Desenvolvimento](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Framework-de-Desenvolvimento-(p%C3%A1gina-WIP))
 * Logs das reuniões
 * Logs das avaliações bi-semanais
-* [Issues](https://github.com/EngSoft-Grupo2/gatopreto/issues)
+* [Sprints](https://github.com/EngSoft-Grupo2/gatopreto/milestones)
 __________________________________
 * Diretrizes da wiki
 __________________________________
