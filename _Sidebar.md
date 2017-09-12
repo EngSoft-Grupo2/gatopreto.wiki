@@ -12,4 +12,4 @@ __________________________________
 __________________________________
 * Diretrizes da wiki
 __________________________________
-* Membros
+* [Membros](https://github.com/orgs/EngSoft-Grupo2/people)
