@@ -6,7 +6,7 @@
 __________________________________
 ### Processo de desenvolvimento
 * [Framework de Desenvolvimento](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Framework-de-Desenvolvimento-(p%C3%A1gina-WIP))
-* Logs das reuniões
+* [Logs das reuniões](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Logs-das-reuni%C3%B5es)
 * Logs das avaliações bi-semanais
 * [Sprints](https://github.com/EngSoft-Grupo2/gatopreto/milestones?direction=asc&sort=due_date&state=open)
 __________________________________
