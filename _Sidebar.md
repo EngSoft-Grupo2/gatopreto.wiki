@@ -1,3 +1,5 @@
+## [Membros](https://github.com/orgs/EngSoft-Grupo2/people)
+________________________
 ### Diretrizes do projeto
 * [Diretrizes específicas da engine](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-espec%C3%ADficas-da-engine)
 * [Diretrizes da estrutura de arquivos](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-da-estrutura-de-arquivos)
@@ -11,5 +13,3 @@ __________________________________
 * [Sprints](https://github.com/EngSoft-Grupo2/gatopreto/milestones?direction=asc&sort=due_date&state=open)
 __________________________________
 * Diretrizes da wiki
-__________________________________
-* [Membros](https://github.com/orgs/EngSoft-Grupo2/people)
