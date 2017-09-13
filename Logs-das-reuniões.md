@@ -1,4 +1,4 @@
-# (Reuniões anteriores)[https://trello.com/b/4JlRxKl6/engenharia-de-software]
+# [Reuniões anteriores](https://trello.com/b/4JlRxKl6/engenharia-de-software)
 -------------------
 # Reunião 12/09
 
