@@ -8,7 +8,7 @@ __________________________________
 ### Processo de desenvolvimento
 * [Framework de Desenvolvimento](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Framework-de-Desenvolvimento)
 * [Logs das reuniões](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Logs-das-reuni%C3%B5es)
-* Logs das avaliações bi-semanais
+* <span style="color:red">**Logs das avaliações bi-semanais**</span>
 * [Sprints](https://github.com/EngSoft-Grupo2/gatopreto/milestones?direction=asc&sort=due_date&state=open)
 __________________________________
-* Diretrizes da wiki
+* **Diretrizes da wiki**
