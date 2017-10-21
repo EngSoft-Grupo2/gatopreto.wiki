@@ -4,6 +4,7 @@
 * [Diretrizes da estrutura de arquivos](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-da-estrutura-de-arquivos)
 * [Diretrizes de código](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-de-c%C3%B3digo)
 * [Diretrizes para controle de versão](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Diretrizes-para-controle-de-vers%C3%A3o)
+* [Banco de dados: Cards](..wiki/Banco-de-dados:-Cards)
 __________________________________
 ### Processo de desenvolvimento
 * [Framework de Desenvolvimento](https://github.com/EngSoft-Grupo2/gatopreto/wiki/Framework-de-Desenvolvimento)
