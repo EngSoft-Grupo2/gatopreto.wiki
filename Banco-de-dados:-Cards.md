@@ -4,12 +4,12 @@ Nesta página, é demonstrado como funciona o armazenamento de cards usado no Pr
 * Os campos dos cards foram definidos em [#22](../issues/22). Comente nessa issue qualquer sugestão de mudança ou atualização.
 * Para evitar conflitos, o desenvolvimento e alteração de cards DEVE ser feito na branch [_cards_](../tree/cards). Recomendo o SourceTree para controle de versão. Se estiver trabalhando em outra branch e quiser atualizar os cards, use o comando
 
-    ``git rebase origin/cards``
+    ``git merge origin/cards``
 
 Se acontecer algum problema (como conflitos), entre em contato com o Bruno.
 * Pode ser que a especificação das cards mude (a classe que define o ScriptableObject). Isso sempre será feito na branch [_develop_](../tree/develop), portanto se estiver trabalhando na branch _cards_, mantenha a especificação atualizada usando o comando
 
-    ``git rebase origin/develop``
+    ``git merge origin/develop``
 
 antes de dar push nas suas cartas criadas, e verificar as mudanças, se existirem. Em caso de conflitos, entre em contato com o Bruno.
 * Para criar um Card, garanta que esteja na branch _cards_, e na aba Project do Unity, clique com o botão direito na pasta "_Project/Data/Cards" e depois clique em Create>Card. Um arquivo CardData será criado. Dê um nome apropriado à ele.
