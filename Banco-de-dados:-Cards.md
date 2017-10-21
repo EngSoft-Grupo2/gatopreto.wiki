@@ -14,7 +14,7 @@ Se acontecer algum problema (como conflitos), entre em contato com o Bruno.
 antes de dar push nas suas cartas criadas, e verificar as mudanças, se existirem. Em caso de conflitos, entre em contato com o Bruno.
 * Para criar um Card, garanta que esteja na branch _cards_, e na aba Project do Unity, clique com o botão direito na pasta "_Project/Data/Cards" e depois clique em Create>Card. Um arquivo CardData será criado. Dê um nome apropriado à ele.
 * Para organizar, NÃO CRIE CARDS EM OUTRAS PASTAS, somente em "_Project/Data/Cards"!
-* Preencha os campos apropriadamente. O identificador deve ser, de preferência, igual ao nome do arquivo, mas não faz diferença. Os sprites, devem ser, de preferência, de alta resolução e quadrados (p. ex: https://github.com/EngSoft-Grupo2/gatopreto/blob/interface/Assets/Images/big-boss-ceo-sitting-at-the-desk-with-laptop_3446-256.jpg)
+* Preencha os campos apropriadamente. O identificador deve ser, de preferência, igual ao nome do arquivo, mas não faz diferença. Os sprites, devem ser como definido aqui: [#9](../issues/9).
 * Nos campos "Decision Effects", mude o campo "Size" para mudar o número de atributos que a card vai modificar ao fazer a decisão correspondente. Os atributos foram definidos em [#5](../issues/5).
 * O campo "Operation" define a operação que a card vai realizar:
 
