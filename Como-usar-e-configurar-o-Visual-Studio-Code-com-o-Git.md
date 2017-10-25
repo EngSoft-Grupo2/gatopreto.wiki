@@ -11,7 +11,7 @@
     * (Opcional) eppz!
     * (Opcional) C# FixFormat
 * Fechar o Code.
-* Depois de instalado, ir no menu "Edit>Preferences...>External Tools" do Unity, e mudar o External Script Editor para o executável do Visual Studio Code (.exe) que está na pasta que você o instalou.
+* Ir no menu "Edit>Preferences...>External Tools" do Unity, e mudar o External Script Editor para o executável do Visual Studio Code (.exe) que está na pasta que você o instalou.
 * Abrir um script qualquer pelo Unity, o Visual Studio Code vai criar uma solução.
 * Tudo pronto. Provavelmente o Code vai pedir suas credenciais do GitHub alguma hora.
 
