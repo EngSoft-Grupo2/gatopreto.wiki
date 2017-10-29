@@ -37,4 +37,4 @@ Se você tá começando a tralhar com controle de versão agora:
 * Para fazer commits é só ir no menu "Source Control", digitar a mensagem e clicar no "V".
 * Para sincronizar a branch local com o repositório remoto (fazer pull e push) é só clicar na "rodinha" ao lado do nome da branch
 * Para fazer checkout (mudar de branch), é só clicar onde está o "master" e selecionar a branch que quiser. Nós estamos usando a master somente após terminar sprints, portanto prefira usar a branch "develop" para trabalhar.
-* Qualquer conflito de merge é só me avisar (Bruno) que a gente tenta corrigir.
+* Qualquer conflito de merge é só me avisar (Bruno) que a gente tenta corrigir. Para evitar conflitos, evite mudar a estrutura das pastas e metadados e procure trabalhar sempre em Scenes diferentes (duplique a Scene que quiser, se necessário), para que as mudanças sejam integradas manualmente eventualmente.
